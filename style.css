@@ -17,7 +17,7 @@
   #form {
     background-color: white;
     width: 40vw;
-    height: 80vh;
+    height: 90vh;
     border-radius: 10px;
   }
   #text {
@@ -71,3 +71,60 @@ margin-top: 2vh;
  outline: none;
  padding: 5px;
 }
+#forgot-password {
+  display: flex;
+  justify-content: flex-end;
+  width: 93%;
+  margin-top: 1vh;
+}
+#forgot-password {
+font-size: 12px;
+color: #4b24c7;
+font-weight: bold;
+}
+#create-account {
+  width: 85%;
+  margin-left: 3vw;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 3vh;
+}
+#button-login {
+width: 100%;
+background-color: #4b24c7;
+border-radius: 5px;
+border: none;
+height: 7vh;
+color: white;
+cursor: pointer;
+}
+#button-create {
+width: 100%;
+background-color: white;
+border: 1px solid #acafb5;
+border-radius: 5px;
+height: 7vh;
+color: #4b24c7;
+cursor: pointer;
+font-weight: bold;
+}
+#hrs {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  height: 10vh;
+}
+#hrs hr {
+  flex: 1;
+  color: #acafb5;
+  
+
+}
+
+
+
+
